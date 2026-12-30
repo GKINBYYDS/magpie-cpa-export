@@ -3,7 +3,7 @@
   "files": [
     "index.js",
     "presets.json",
-    "index.html",
+    "page",
     "README.md"
   ],
   "keywords": [
@@ -26,7 +26,7 @@
         "zh": "CPA 迁移导出",
         "en": "CPA Export"
       },
-      "file": "index.html",
+      "file": "page/index.html",
       "service": {
         "port": 3499,
         "option": "port"
@@ -40,5 +40,5 @@
   "main": "./index.js",
   "name": "magpie-cpa-export",
   "type": "module",
-  "version": "0.1.0"
+  "version": "0.1.1"
 }
