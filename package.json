@@ -1,0 +1,44 @@
+{
+  "description": "Export Magpie API-key providers as CPA (CLIProxyAPI) config YAML, and download the encrypted Magpie backup file",
+  "files": [
+    "index.js",
+    "presets.json",
+    "index.html",
+    "README.md"
+  ],
+  "keywords": [
+    "magpie",
+    "magpie-page",
+    "magpie-plugin",
+    "cliproxyapi",
+    "cpa",
+    "migration"
+  ],
+  "license": "MIT",
+  "magpie": {
+    "name": "CPA 迁移导出",
+    "options": {
+      "port": 3499
+    },
+    "page": {
+      "title": "CPA 迁移导出",
+      "titles": {
+        "zh": "CPA 迁移导出",
+        "en": "CPA Export"
+      },
+      "file": "index.html",
+      "service": {
+        "port": 3499,
+        "option": "port"
+      }
+    },
+    "summary": {
+      "en": "Export Magpie API-key providers as CPA config YAML and download the encrypted backup",
+      "zh": "把 Magpie 的 API 密钥型供应商导出为 CPA 配置，并下载加密备份文件"
+    }
+  },
+  "main": "./index.js",
+  "name": "magpie-cpa-export",
+  "type": "module",
+  "version": "0.1.0"
+}
